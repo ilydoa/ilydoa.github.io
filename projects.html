@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects · Ilayda Dogan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-title">Ilayda Dogan</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">About</a>
+        <a href="publications.html">Publications</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="index.html#cv">CV</a>
+        <button
+          id="theme-toggle"
+          class="theme-btn"
+          aria-label="Toggle dark mode"
+          title="Toggle theme"
+        >
+          <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-header">
+      <h1 class="page-title">Projects</h1>
+      <p class="page-subtitle">Applied work from internships, fellowships, and hackathons.</p>
+    </section>
+
+    <section class="projects-stack">
+      <!-- Project 1 -->
+      <article class="project-card">
+        <p class="project-meta">Library of Congress, LC Labs · Junior Fellow · 2024</p>
+        <h2 class="project-title">Collaging through Space and Time</h2>
+        <p class="project-desc">
+          An interactive tool that uses image segmentation to cut subjects out of free-to-use Library of Congress photographs and collage them onto historical backgrounds. I worked on the segmentation pipeline and designed and built the web interface, and the project was featured on the Library’s blog.
+        </p>
+        <div class="project-footer">
+          <div class="tag-list">
+            <span class="tag-chip">Computer vision</span>
+            <span class="tag-chip">Digital humanities</span>
+            <span class="tag-chip">Web</span>
+          </div>
+          <div class="project-actions">
+            <a href="#" class="pill-btn" target="_blank" rel="noopener">Live site</a>
+            <a href="#" class="pill-btn" target="_blank" rel="noopener">Blog post</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card">
+        <p class="project-meta">Break Through Tech AI Studio × Relativity · 2024</p>
+        <h2 class="project-title">Measuring Bias in LLM Sentiment Analysis</h2>
+        <p class="project-desc">
+          Built a Gemini-based sentiment classifier and evaluated its performance disparities using the Amazon Generalized Fairness Metrics dataset and synthetic data, then presented implications for LLM use in the legal system to Relativity.
+        </p>
+        <div class="project-footer">
+          <div class="tag-list">
+            <span class="tag-chip">Fairness</span>
+            <span class="tag-chip">LLM evaluation</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card">
+        <p class="project-meta">UMD InfoChallenge · 1st place, Data Analytics track · 2025</p>
+        <h2 class="project-title">What Drives DC Metro Ridership?</h2>
+        <p class="project-desc">
+          Merged WMATA ridership with NOAA weather data to study how day, time, station, and events shape who rides the Metro and why. Placed first of 20 teams from Maryland universities.
+        </p>
+        <div class="project-footer">
+          <div class="tag-list">
+            <span class="tag-chip">Data analysis</span>
+            <span class="tag-chip">Visualization</span>
+          </div>
+          <div class="project-actions">
+            <a
+              href="https://github.com/ilydoa/InfoChallengeTeam25049"
+              class="pill-btn"
+              target="_blank"
+              rel="noopener"
+            >
+              Code
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 4 -->
+      <article class="project-card">
+        <p class="project-meta">Technica 2024 · Best Gamification Hack · 2024</p>
+        <h2 class="project-title">Escape the Musical Forest</h2>
+        <p class="project-desc">
+          A story-driven game that teaches aural music theory: players identify or sing intervals and a pitch-detection algorithm checks their answers. I designed the game in Figma, built the Pygame user flow, and composed the soundtrack.
+        </p>
+        <div class="project-footer">
+          <div class="tag-list">
+            <span class="tag-chip">Game</span>
+            <span class="tag-chip">Audio</span>
+            <span class="tag-chip">Design</span>
+          </div>
+          <div class="project-actions">
+            <a
+              href="https://devpost.com/software/escape-the-musical-forest"
+              class="pill-btn"
+              target="_blank"
+              rel="noopener"
+            >
+              Devpost
+            </a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      © 2026 Ilayda Dogan · Last updated October 2026
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
