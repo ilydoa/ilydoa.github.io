@@ -18,9 +18,8 @@
       <a href="index.html" class="site-title">Ilayda Dogan</a>
       <nav class="site-nav" aria-label="Primary">
         <a href="index.html">About</a>
-        <a href="publications.html">Publications</a>
         <a href="projects.html" class="active">Projects</a>
-        <a href="index.html#cv">CV</a>
+        <a href="https://drive.google.com/file/d/1J4yMH5eL-oBnMFju10Pl_bXW46ArE1DS/view?usp=sharing">CV</a>
         <button
           id="theme-toggle"
           class="theme-btn"
@@ -42,92 +41,96 @@
   <main class="container">
     <section class="page-header">
       <h1 class="page-title">Projects</h1>
-      <p class="page-subtitle">Applied work from internships, fellowships, and hackathons.</p>
+      <p class="page-subtitle">Below are my completed research and featured projects from internships, fellowships, and hackathons!</p>
     </section>
 
     <section class="projects-stack">
-      <!-- Project 1 -->
+      <!-- Paper -->
       <article class="project-card">
-        <p class="project-meta">Library of Congress, LC Labs · Junior Fellow · 2024</p>
-        <h2 class="project-title">Collaging through Space and Time</h2>
+        <p class="project-meta">UMD CLIP Lab · Undergraduate Researcher · 2026</p>
+        <h2 class="project-title">TurEngMix: A Text Corpus and Benchmark for Turkish-English Code-Mixed Language Identification and Named Entity Recognition</h2>
         <p class="project-desc">
-          An interactive tool that uses image segmentation to cut subjects out of free-to-use Library of Congress photographs and collage them onto historical backgrounds. I worked on the segmentation pipeline and designed and built the web interface, and the project was featured on the Library’s blog.
+          Turkish-English speakers often attach Turkish suffixes to English stems, creating single mixed-language tokens that current NLP systems struggle with. We release a <b>5,549-post corpus</b>b> (~487K tokens) and a <b>human-annotated benchmark</b> for language identification and named entity recognition.
         </p>
         <div class="project-footer">
           <div class="tag-list">
-            <span class="tag-chip">Computer vision</span>
-            <span class="tag-chip">Digital humanities</span>
-            <span class="tag-chip">Web</span>
+            <span class="tag-chip">Multilingual NLP</span>
+            <span class="tag-chip">Benchmark Creation</span>
+            <span class="tag-chip">LLM Evaluation</span>
           </div>
           <div class="project-actions">
-            <a href="#" class="pill-btn" target="_blank" rel="noopener">Live site</a>
-            <a href="#" class="pill-btn" target="_blank" rel="noopener">Blog post</a>
+            <a href="https://aclanthology.org/2026.wnut-1.24/" class="pill-btn">Paper</a>
+            <a href="https://huggingface.co/datasets/ilydoa/TurEngMix" class="pill-btn">Dataset</a>
+          </div>
+        </div>
+      </article>
+
+
+      <!-- Project 1 -->
+      <article class="project-card">
+        <p class="project-meta">Break Through Tech AI Studio × Relativity · 2024</p>
+        <h2 class="project-title">Measuring Bias in LLM Sentiment Analysis</h2>
+        <p class="project-desc">
+          Built a Gemini-based sentiment classifier and evaluated its <b>performance disparities</b> using the Amazon Generalized Fairness Metrics dataset and synthetic data, then delivered industry presentation to <a href="https://www.relativity.com">Relativity Software</a> on implications for <b>LLM use in the legal system</b>.
+        </p>
+        <div class="project-footer">
+          <div class="tag-list">
+            <span class="tag-chip">Bias and Fairness</span>
+            <span class="tag-chip">Synthetic Data Creation</span>
+            <span class="tag-chip">LLM evaluation</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/relativity-1c/relativity-1c" class="pill-btn">Project Repository</a>
           </div>
         </div>
       </article>
 
       <!-- Project 2 -->
       <article class="project-card">
-        <p class="project-meta">Break Through Tech AI Studio × Relativity · 2024</p>
-        <h2 class="project-title">Measuring Bias in LLM Sentiment Analysis</h2>
-        <p class="project-desc">
-          Built a Gemini-based sentiment classifier and evaluated its performance disparities using the Amazon Generalized Fairness Metrics dataset and synthetic data, then presented implications for LLM use in the legal system to Relativity.
-        </p>
-        <div class="project-footer">
-          <div class="tag-list">
-            <span class="tag-chip">Fairness</span>
-            <span class="tag-chip">LLM evaluation</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 3 -->
-      <article class="project-card">
         <p class="project-meta">UMD InfoChallenge · 1st place, Data Analytics track · 2025</p>
         <h2 class="project-title">What Drives DC Metro Ridership?</h2>
         <p class="project-desc">
-          Merged WMATA ridership with NOAA weather data to study how day, time, station, and events shape who rides the Metro and why. Placed first of 20 teams from Maryland universities.
+          Merged WMATA ridership with NOAA weather data to study how day, time, station, and events shape who rides the DC Metro and why. Placed <b>first</b> of 20 teams from Maryland universities.
         </p>
         <div class="project-footer">
           <div class="tag-list">
-            <span class="tag-chip">Data analysis</span>
+            <span class="tag-chip">Data Analysis</span>
             <span class="tag-chip">Visualization</span>
           </div>
           <div class="project-actions">
             <a
               href="https://github.com/ilydoa/InfoChallengeTeam25049"
               class="pill-btn"
-              target="_blank"
-              rel="noopener"
             >
-              Code
+              Project Repository
             </a>
           </div>
         </div>
       </article>
 
-      <!-- Project 4 -->
+      <!-- Project 3 -->
       <article class="project-card">
-        <p class="project-meta">Technica 2024 · Best Gamification Hack · 2024</p>
-        <h2 class="project-title">Escape the Musical Forest</h2>
+        <p class="project-meta">Library of Congress, LC Labs · Junior Fellow · 2024</p>
+        <h2 class="project-title">Collaging through Space and Time</h2>
         <p class="project-desc">
-          A story-driven game that teaches aural music theory: players identify or sing intervals and a pitch-detection algorithm checks their answers. I designed the game in Figma, built the Pygame user flow, and composed the soundtrack.
+          An interactive tool that uses image segmentation to cut subjects out of free-to-use Library of Congress photographs and collage them onto historical backgrounds. I worked on the <b>segmentation pipeline</b> and <b>designed and built the web interface</b>, and the project was featured on the Library’s blog.
         </p>
         <div class="project-footer">
           <div class="tag-list">
-            <span class="tag-chip">Game</span>
-            <span class="tag-chip">Audio</span>
-            <span class="tag-chip">Design</span>
+            <span class="tag-chip">Computer Vision</span>
+            <span class="tag-chip">Digital Humanities</span>
+            <span class="tag-chip">Web</span>
           </div>
           <div class="project-actions">
-            <a
-              href="https://devpost.com/software/escape-the-musical-forest"
-              class="pill-btn"
-              target="_blank"
-              rel="noopener"
-            >
-              Devpost
-            </a>
+            <a href="https://libraryofcongress.github.io/collaging-space-time/" class="pill-btn">Live site</a>
+            <a href="https://blogs.loc.gov/thesignal/2024/11/collaging-library-digital-collections/?loclr=eadpb" class="pill-btn">Blog post</a>
+            <div class="project-actions">
+              <a
+                href="https://github.com/LibraryOfCongress/collaging-space-time/blob/main/README.md"
+                class="pill-btn"
+              >
+                Project Repository
+              </a>
           </div>
         </div>
       </article>
